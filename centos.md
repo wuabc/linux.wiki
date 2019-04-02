@@ -1,4 +1,6 @@
 
+how to on redhat el 7  https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/
+
 how to on centos7  https://www.krizna.com/category/centos/centos-7/
 
 1. How to Setup network on centos 7
