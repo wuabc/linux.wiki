@@ -1,5 +1,8 @@
 
 1.vpn 端口
+
+参考：http://xshell.net/networks/339.html
+
 * PPTP端口：TCP: 1723
 * ———————————
 * L2TP
