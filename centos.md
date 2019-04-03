@@ -22,3 +22,7 @@ https://www.krizna.com/centos/install-phpmyadmin-centos-7/
 5.How to install LAMP server on centos 7
 
 https://www.krizna.com/centos/install-lamp-server-centos-7/
+
+6.Logical Volume Management with webmin
+
+https://doxfer.webmin.com/Webmin/Logical_Volume_Management
