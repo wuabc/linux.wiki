@@ -26,3 +26,12 @@ https://www.krizna.com/centos/install-lamp-server-centos-7/
 6.Logical Volume Management with webmin
 
 https://doxfer.webmin.com/Webmin/Logical_Volume_Management
+
+7. yum 原理
+
+https://www.jianshu.com/p/9fba83941548
+
+https://www.cnblogs.com/jdxn/p/6755136.html
+
+https://jingyan.baidu.com/article/215817f7aef2e01eda1423f4.html
+
