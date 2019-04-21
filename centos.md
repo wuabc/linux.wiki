@@ -31,6 +31,8 @@ https://doxfer.webmin.com/Webmin/Logical_Volume_Management
 
 https://www.jianshu.com/p/9fba83941548
 
+http://man.linuxde.net/yum
+
 https://www.cnblogs.com/jdxn/p/6755136.html
 
 https://jingyan.baidu.com/article/215817f7aef2e01eda1423f4.html
