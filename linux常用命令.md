@@ -59,3 +59,25 @@
 *    write命令 
 *    wall命令 
 *    mail命令 
+
+用户配置文件和管理相关文件 
+*  用户信息文件/etc/passwd 
+*  影子文件/etc/shadow 
+*  组信息文件/etc/group 
+*  组密码文件/etc/gshadow 
+
+用户管理命令 
+*  添加用户：useradd 
+*  修改用户密码：passwd 
+*  修改用户信息：usermod 
+*  修改用户密码状态：chage 
+*  删除用户：userdel 
+*  查看用户的UID和GID：id 
+*  切换用户身份：su 
+
+用户组管理命令 
+*  添加用户组：groupadd 
+*  修改用户组：groupmod 
+*  删除用户组：groupdel 
+*  把用户添加进组或从组中删除：gpasswd 
+*  改变有效组：newgrp 
