@@ -89,3 +89,13 @@
 *  文件系统属性chattr权限 
 *  设定文件系统属性chattr 
 *  查看文件系统属性lsattr 
+
+文件系统常用命令
+*  文件系统查看命令df 
+*  统计目录或文件所占磁盘空间大小命令du 
+*  挂载命令mount和卸载命令umount 
+*  文件系统检测与修复命令fsck 
+*  显示磁盘状态命令dumpe2fs 
+*  fdisk命令分区 
+*   /etc/fstab文件修复 
+*  parted命令分区 
