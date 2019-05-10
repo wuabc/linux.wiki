@@ -81,3 +81,11 @@
 *  删除用户组：groupdel 
 *  把用户添加进组或从组中删除：gpasswd 
 *  改变有效组：newgrp 
+
+文件特殊权限――SetUID、SetGID、Sticky BIT 
+*  文件特殊权限之SetUID 
+*  文件特殊权限之SetGID 
+*  文件特殊权限之Sticky BIT 
+*  文件系统属性chattr权限 
+*  设定文件系统属性chattr 
+*  查看文件系统属性lsattr 
