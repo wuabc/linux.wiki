@@ -99,3 +99,5 @@
 *  fdisk命令分区 
 *   /etc/fstab文件修复 
 *  parted命令分区 
+
+![](https://img11.360buyimg.com/n1/jfs/t1/1/18/6538/287386/5b9f7afdE23db987b/cddefd98978cef28.jpg)
