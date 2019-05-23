@@ -38,5 +38,11 @@ https://www.cnblogs.com/jdxn/p/6755136.html
 https://jingyan.baidu.com/article/215817f7aef2e01eda1423f4.html
 
 8.nginx
+
   how to yum install nginx
+
   http://nginx.org/en/linux_packages.html#RHEL-CentOS
+
+9.用webmin管理LNMP生产环境及Linux系统
+
+https://blog.csdn.net/harryxlb/article/details/7369152
