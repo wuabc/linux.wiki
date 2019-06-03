@@ -1,3 +1,8 @@
+5  tomcat
+    https://hub.docker.com/_/tomcat
+
+    docker run -d -p 8888:8080 tomcat:8.0
+
 4、每天5分钟 玩转docker
 
    https://www.cnblogs.com/CloudMan6/tag/Docker/default.html?page=10
