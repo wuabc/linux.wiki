@@ -1,7 +1,8 @@
-6\ seafile
+6、 seafile
 
 https://manual-cn.seafile.com/deploy/deploy_with_docker.html
 
+https://www.seafile.com/download/
 
 5  tomcat
     https://hub.docker.com/_/tomcat
