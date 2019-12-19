@@ -1,0 +1,13 @@
+ CentOS7 x86_64 系统默认是已安装 EPEL 的，不过却是未启用状态，所以我们首先运行命令：
+
+yum install -y epel-release
+安装好 EPEL 之后，还需要运行这个命令：
+
+yum install -y yum-utils && yum-config-manager --enable epel
+来启用 EPEL，这样才可以运行命令：
+
+yum install -y python-pip
+来安装 pip 工具。最后，建议大家再运行命令：
+
+pip install --upgrade pip
+来更新 pip 到最新版本。
