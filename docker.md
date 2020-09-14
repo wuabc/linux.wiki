@@ -1,3 +1,8 @@
+7、nginx gui   【20200914】
+
+   https://github.com/onlyGuo/nginx-gui
+
+
 6、 seafile
 
 https://manual-cn.seafile.com/deploy/deploy_with_docker.html
