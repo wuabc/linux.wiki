@@ -2,6 +2,11 @@
 
    https://github.com/onlyGuo/nginx-gui
 
+   https://leanote.zzzmh.cn/blog/post/5cc7f63616199b068300001c
+ 
+   https://zzzmh.cn/
+
+
 
 6、 seafile
 
