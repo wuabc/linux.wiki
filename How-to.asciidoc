@@ -3,3 +3,30 @@
 How To Install Webmin on Ubuntu 16.04
 https://www.digitalocean.com/community/tutorials/how-to-install-webmin-on-ubuntu-16-04
 
+How to Install Node.js and npm on CentOS 7
+https://linuxize.com/post/how-to-install-node-js-on-centos-7/#:~:text=To%20install%20Node.js%20and%20npm%20from%20the%20NodeSource,...%203%20Verify%20the%20Node.js%20and%20npm%20Installation
+
+1. Add NodeSource yum repository
+The current LTS version of Node.js is version 10.x. If you want to install version 8 just change setup_10.x with setup_8.x in the command below.
+
+Run the following curl command to add the NodeSource yum repository to your system:
+
+curl -sL https://rpm.nodesource.com/setup_10.x | sudo bash -
+2. Install Node.js and npm
+Once the NodeSource repository is enabled, install Node.js and npm by typing:
+
+sudo yum install nodejs
+When prompted to import the repository GPG key, type y, and press Enter.
+3. Verify the Node.js and npm Installation
+To check that the installation was successful, run the following commands which will print the Node.js and npm versions.
+
+Print Node.js version:
+
+node --version
+v10.13.0
+Print npm version:
+
+npm --version
+6.4.1
+
+
